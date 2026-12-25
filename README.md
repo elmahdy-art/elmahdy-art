@@ -17,6 +17,8 @@ My course capstone is a team of four AI agents that researches a market and writ
 
 Now code writes that table. Unanswered questions go back to the researcher once, and a finding gets cut if none of the tools returned its link. In the next seven full runs every link came from the tools, though only two of the seven hit all four targets. Those runs also used a stronger model, so some of the gain comes from that.
 
+[See the agents](https://github.com/mAhDy505/market-research-agents)
+
 ## One job, six ways
 
 This job search agent reads postings, checks them against a candidate's rules and writes a short list. It never sends an application. I built the same one in LangChain, LangGraph, CrewAI, AutoGen and n8n, plus a plain Python version of the steps that need no AI. In the free test all five AI versions sort the jobs the same way, and CrewAI sends 64% more text than LangChain to do it. On a real run, a Qwen model on my own PC put all nine test postings on the right list.
