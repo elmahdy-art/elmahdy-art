@@ -25,7 +25,7 @@ Five AI frameworks reached the same shortlist in a scripted test. CrewAI sent 64
 
 ## How I work
 
-I choose the problem, set the rules and check the results. Claude Code writes most of the code. I also use Codex to review projects, test changes and prepare the examples here.
+I choose the problem, set the rules and check the results. AI is the tool I use for most of the code.
 
 The research project began as my capstone for Virginia Tech’s [Applied Agentic AI certificate program](https://badges.parchment.com/public/assertions/TQ6Io6Y8RkeefGAic9ivXQ), which I completed in December 2026.
 
